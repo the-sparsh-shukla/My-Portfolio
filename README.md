@@ -141,13 +141,7 @@ My-Portfolio/
 
 ## 🔧 Environment Variables
 
-Create a `.env` file in the root directory (optional):
-
-```
-VITE_GEMINI_API_KEY=your_api_key_here
-```
-
-If using Google Genai features, ensure the API key is properly configured.
+No environment variables are required for the current portfolio setup.
 
 ## 📦 Dependencies
 
@@ -338,13 +332,7 @@ Edit `index.html` to change the browser tab title and favicon.
 
 ## Environment Variables
 
-The Vite configuration reads `GEMINI_API_KEY` from environment variables.
-
-If needed, create a local env file (for example `.env.local`) and add:
-
-```env
-GEMINI_API_KEY=your_key_here
-```
+No environment variables are required for local development.
 
 ## Notes
 
